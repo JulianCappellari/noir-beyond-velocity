@@ -40,10 +40,18 @@ html.cinema .cp-seam { display: block; position: absolute; z-index: 41; left: 0;
 html.cinema .cp-fade { display: block; z-index: 50; }
 
 @media (max-width: 899px) {
-  html.cinema .cp-plate { left: var(--pad); right: auto; top: auto; bottom: clamp(20px, 6svh, 54px); transform: none; width: min(92vw, 460px); }
-  html.cinema .cp-plate[data-id] { width: min(92vw, 460px); }
-  html.cinema .cp-cap { bottom: auto; top: 86px; }
-  html.cinema .cp-hot { left: 50%; top: 40%; }
+  /* Portrait composition: caption on top over a solid scrim, the macro plate as the hero of each step at the
+     bottom (uniform 4:3 crop, so the wide instrument strip is a real detail and not a thin repeat of the cabin),
+     and the cabin camera drifting in the band between them. No floating marker. */
+  html.cinema .cp-plate { left: var(--pad); right: var(--pad); top: auto; bottom: clamp(24px, 6svh, 56px); transform: none; width: auto; aspect-ratio: 4 / 3 !important; }
+  html.cinema .cp-plate[data-id] { width: auto; }
+  /* the instrument plate is a 4.5:1 strip: cropping it to 4:3 would upscale it ~3.4x and pixelate it, so it keeps its own ratio */
+  html.cinema .cp-plate[data-id="instruments"] { aspect-ratio: 1020 / 226 !important; bottom: clamp(120px, 24svh, 220px); }
+  html.cinema .cp-cap { left: var(--pad); right: var(--pad); bottom: auto; top: 92px; max-width: none; }
+  html.cinema .cp-title { font-size: clamp(30px, 8.4vw, 44px); }
+  html.cinema .cp-copy { font-size: 16px; }
+  html.cinema .cp-hot { display: none; }
   html.cinema .cp-dots { top: 70px; bottom: auto; }
-  html.cinema .cp-vignette { background: linear-gradient(180deg, rgb(8 9 11 / 0.85), rgb(8 9 11 / 0) 40%, rgb(8 9 11 / 0) 55%, rgb(8 9 11 / 0.85) 100%); }
+  html.cinema .cp-vignette { background: linear-gradient(180deg, rgb(8 9 11 / 0.96) 0%, rgb(8 9 11 / 0.88) 30%, rgb(8 9 11 / 0.15) 48%, rgb(8 9 11 / 0.1) 60%, rgb(8 9 11 / 0.9) 100%); }
+  html.cinema .cp-intro { bottom: clamp(48px, 10svh, 100px); }
 }
