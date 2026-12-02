@@ -38,7 +38,10 @@ html.cinema .hero-reveal { opacity: 0; }
   .hero-specs .spec-note { display: none; }
   .scroll-cue { bottom: 22px; }
   .hero-beat { top: 92px; }
-  .hero-actions .btn { min-height: 48px; padding: 0 20px; font-size: 16px; }
+  .hero-actions { flex-wrap: nowrap; gap: 8px; }
+  .hero-actions .btn { min-height: 46px; padding: 0 14px; font-size: 14px; letter-spacing: 0.1em; --cut: 10px; flex: 1 1 auto; justify-content: center; }
+  .hero-copy .lede { display: none; }
+  .hero-specs { bottom: 52px; }
 }
 .hero-beat-static { display: none; padding: 48px var(--pad); background: var(--obsidian); }
 .hero-beat-static .display { font-size: clamp(36px, 5vw, 72px); line-height: 0.95; }

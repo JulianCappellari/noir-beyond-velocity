@@ -37,7 +37,7 @@ export function Statement() {
     const draw = () => {
       const q = S.q;
       cv.current?.draw(q, {
-        zoom: 1.42 - 0.42 * smooth(0, 0.8, q),
+        zoom: (mobile ? 1.55 : 1.42) - (mobile ? 0.37 : 0.42) * smooth(0, 0.8, q),
         cx: mobile ? 0.45 : 0.62,
         cy: 0.58,
         sweep: range(q, 0, 0.35) * 1.4 - 0.2,
@@ -131,7 +131,7 @@ export function Statement() {
             disabled={reduced || mobile === null}
             alt="NOIR NØ1 from the rear three-quarter in low key light: three crimson light strokes per corner above a vented carbon diffuser"
             dprCap={1.75}
-            base={{ anchor: 0.62 }}
+            base={{ anchor: mobile ? 0.5 : 0.62 }}
             sharp
             onStatus={setStatus}
           />

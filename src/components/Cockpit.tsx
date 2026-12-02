@@ -94,7 +94,11 @@ export function Cockpit() {
         },
       });
       const cam = { x: 0, y: 0, s: 1.14 };
-      const setCam = () => gsap.set(".cp-cam", { xPercent: cam.x, yPercent: cam.y, scale: cam.s });
+      // never let the camera travel past the plate edge (would reveal black borders on tall phone screens)
+      const setCam = () => {
+        const lim = Math.max(0, (cam.s - 1) * 50);
+        gsap.set(".cp-cam", { xPercent: Math.max(-lim, Math.min(lim, cam.x)), yPercent: Math.max(-lim, Math.min(lim, cam.y)), scale: cam.s });
+      };
       setCam();
       // the cut
       tl.fromTo(".cp-seam", { scaleX: 0, opacity: 1 }, { scaleX: 1, duration: 0.35, ease: "power3.inOut" }, 0)

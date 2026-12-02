@@ -139,7 +139,7 @@ html.reduced *, html.reduced *::before, html.reduced *::after { animation-durati
 .disclaimer { font-size: 14px; color: var(--silver); opacity: 0.85; }
 
 @media (max-width: 480px) { .chip { padding: 0 11px; font-size: 12px; letter-spacing: 0.1em; gap: 7px; } .header-actions { gap: 6px; } .brand { width: 84px; } }
-@media (max-width: 767px) { .hero-media .cinema-still, .perf-media .cinema-still, .st-media .cinema-still { object-fit: contain; } .hero-media .cinema-still { object-position: 50% 70%; } .perf-media .cinema-still { object-position: 50% 55%; } .st-media .cinema-still { object-position: 50% 62%; } }
+@media (max-width: 767px) { .hero-media .cinema-still, .perf-media .cinema-still, .st-media .cinema-still { object-fit: contain; } .hero-media .cinema-still { object-position: 50% 70%; } .perf-media .cinema-still { object-position: 50% 55%; } .st-media .cinema-still { object-position: 50% 50%; } }
 
 /* Pinning is pure CSS sticky (no JS position toggling → zero layout shift). ScrollTrigger only reads progress. */
 html.cinema .hero, html.cinema .sculpt, html.cinema .perf, html.cinema .cockpit, html.cinema .eng, html.cinema .st-run { height: calc(100svh * (1 + var(--run))); }

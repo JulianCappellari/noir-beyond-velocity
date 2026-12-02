@@ -72,7 +72,8 @@ export const media = {
       m("sequences/final-statement/key-047-signature.webp"),
       m("sequences/final-statement/key-095-outro.webp"),
     ],
-    keysMobile: [m("mobile/final-statement-motion-entry.webp"), m("mobile/final-statement.webp"), m("mobile/final-statement-motion-outro.webp")],
+    // phones use the single portrait plate: blending the differently-framed key plates ghosted a second car
+    keysMobile: [m("mobile/final-statement.webp")],
   },
 } as const;
 
