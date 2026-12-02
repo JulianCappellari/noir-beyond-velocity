@@ -1,0 +1,157 @@
+{
+  "suite_version": "2.3.2",
+  "project_type": "landing",
+  "experience_mode": "showcase",
+  "capabilities": {
+    "has_ui": true,
+    "has_api_or_storage": false,
+    "creative_showcase": true,
+    "uses_gsap_plugins": true,
+    "uses_webgl": true,
+    "has_generated_assets": true,
+    "has_narrative_motion": true,
+    "selects_component_base": false
+  },
+  "skills_read": [
+    {
+      "name": "project-architect",
+      "references": [
+        "routing.md",
+        "workflow-and-gates.md",
+        "security-and-autonomy.md",
+        "fidelity-contract.md"
+      ]
+    },
+    {
+      "name": "product-engineering",
+      "references": [
+        "product-and-mvp.md",
+        "architecture-and-stack.md"
+      ]
+    },
+    {
+      "name": "premium-ux-ui",
+      "references": [
+        "design-principles.md",
+        "creative-quality-bar.md"
+      ]
+    },
+    {
+      "name": "creative-motion",
+      "references": [
+        "motion-choice.md",
+        "creative-showcase-protocol.md",
+        "gsap-advanced.md",
+        "webgl-3d.md"
+      ]
+    },
+    {
+      "name": "visual-production",
+      "references": [
+        "asset-pipelines.md",
+        "asset-checklist.md",
+        "availability-and-asset-policy.md"
+      ]
+    },
+    {
+      "name": "quality-security",
+      "references": [
+        "verification-gates.md",
+        "security-review.md",
+        "visual-acceptance.md",
+        "performance-gates.md",
+        "visual-quality-rubric.md"
+      ]
+    }
+  ],
+  "artifacts": {
+    "product": "docs/PRODUCT.md",
+    "design": "docs/DESIGN.md",
+    "storyboard": "docs/MOTION.md"
+  },
+  "decisions": {
+    "visual_pipeline": "B",
+    "visual_production": "Codex plates reused as-is; derived 1280px frames from Codex MP4s and English copies of engineering SVGs; no procedural geometry . Pipeline B step 4 (own/licensed 3D model) skipped by documented decision: no mesh exists and Blender is not installed, so photographic plates + shader frames are used (BLOCKED in Codex handoff).",
+    "art_direction": "One blade of light: 45-degree diagonal wipes derived from the three-bar lamp signature; car is protagonist in every scene",
+    "stack": "Next 16 static export, GSAP+ScrollTrigger+SplitText, Lenis, raw WebGL shader stage; Three.js/R3F/Spline/Rive deliberately not used (no 3D mesh exists)"
+  },
+  "visual_review": {
+    "captures": [
+      "docs/visual-review/desktop/sheet-awakening.png",
+      "docs/visual-review/mobile/sheet-awakening.png",
+      "docs/visual-review/states/tablet-hero.png"
+    ],
+    "motion_frames": [
+      "docs/visual-review/desktop/sheet-sculpted.png",
+      "docs/visual-review/desktop/sheet-performance.png",
+      "docs/visual-review/desktop/sheet-cockpit.png"
+    ],
+    "rounds": 3,
+    "blockers_open": 0,
+    "quality_issues_open": [
+      "D6: titles slide under fixed header while a chapter scrolls out",
+      "D10: frame times only measured on software WebGL"
+    ]
+  },
+  "scope_exclusions": [
+    "Static site: no API, auth or persistence beyond sessionStorage of the configurator selection (validated on read); reservation form is a demo that sends nothing"
+  ],
+  "checks": [
+    {
+      "name": "build",
+      "status": "PASS",
+      "evidence": "npm run build (Next 16 static export) succeeds; npx tsc --noEmit clean"
+    },
+    {
+      "name": "lint",
+      "status": "PASS",
+      "evidence": "eslint src: 0 errors"
+    },
+    {
+      "name": "unit-tests",
+      "status": "PASS",
+      "evidence": "vitest: 8 tests (18 config URLs exist on disk, sanitisation of hostile storage, step wrap, frame maths)"
+    },
+    {
+      "name": "e2e",
+      "status": "PASS",
+      "evidence": "playwright: 18 tests incl. configurator state/keyboard/swipe/persistence/error rollback, reduced motion, no WebGL, no JS, demo form; 1 test flaky once under load, passes on retry"
+    },
+    {
+      "name": "visual-inspection",
+      "status": "PASS",
+      "evidence": "docs/visual-review desktop 1440, tablet 820, mobile 390, reduced motion, no-WebGL, no-JS; console clean"
+    },
+    {
+      "name": "visual-quality",
+      "status": "PASS",
+      "evidence": "docs/VISUAL_QA.md S1-S12, 3 rounds, 0 blockers"
+    },
+    {
+      "name": "motion-review",
+      "status": "PASS",
+      "evidence": "docs/VISUAL_QA.md D1-D10 with 6-sample sheets per chapter and viewport; D10 not conclusive"
+    },
+    {
+      "name": "accessibility",
+      "status": "PASS",
+      "evidence": "axe-core WCAG 2.2 AA tags: 0 serious/critical (static and cinema editions); keyboard, skip link, focus, reduced motion tested; screen reader NOT_RUN"
+    },
+    {
+      "name": "performance",
+      "status": "PASS",
+      "evidence": "docs/PERFORMANCE.md: LCP 540ms desktop, CLS ~0, bundle 248KB gzip JS; measured on software WebGL only; real-device FPS NOT_RUN"
+    },
+    {
+      "name": "security-review",
+      "status": "PASS",
+      "evidence": "Static site, no secrets, no external requests (asserted in e2e), no writes (asserted), sessionStorage input sanitised, React escaping, no dangerouslySetInnerHTML except constant boot script"
+    }
+  ],
+  "limitations": [
+    "No 3D mesh: car motion is 2.5D over photographic plates (no wheel spin, no true travelling exterior-to-interior)",
+    "Configurator has 3 fixed viewpoints, no 360 and no lighting control (no assets exist)",
+    "Real GPU / phone FPS, Safari, Firefox and screen-reader checks not run",
+    "Nothing deployed"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "suite_version": "2.3.2",
+  "project_type": "other",
+  "capabilities": {
+    "has_ui": false,
+    "has_api_or_storage": false,
+    "creative_showcase": false,
+    "uses_gsap_plugins": false,
+    "uses_webgl": false,
+    "has_generated_assets": true,
+    "has_narrative_motion": false,
+    "selects_component_base": false
+  },
+  "skills_read": [
+    {"name":"project-architect","references":["routing.md","workflow-and-gates.md","security-and-autonomy.md","fidelity-contract.md","execution-evidence.md"]},
+    {"name":"product-engineering","references":["product-and-mvp.md"]},
+    {"name":"premium-ux-ui","references":["creative-quality-bar.md"]},
+    {"name":"creative-motion","references":["motion-choice.md","creative-showcase-protocol.md"]},
+    {"name":"visual-production","references":["asset-pipelines.md","asset-checklist.md","availability-and-asset-policy.md"]},
+    {"name":"quality-security","references":["verification-gates.md","security-review.md","visual-quality-rubric.md"]}
+  ],
+  "artifacts": {
+    "product": "docs/PRODUCT.md",
+    "design": "docs/production/ART_DIRECTION.md",
+    "storyboard": "docs/production/STORYBOARD.md",
+    "handoff": "docs/production/CLAUDE_HANDOFF.md"
+  },
+  "decisions": {
+    "target_experience": "Creative Showcase",
+    "visual_pipeline": "A",
+    "visual_production": "Maestro visual en PNG, placas referenciadas, máscaras por ángulo, entregables estáticos y clips compuestos de placas fijas.",
+    "art_direction": "Hiperdeportivo eléctrico ficticio con iluminación rasante, canal lateral, tres barras por óptica y contraste de superficies oscuras."
+  },
+  "visual_review": {
+    "captures": ["production/noir/review/CONTACT_SHEET.jpg", "production/noir/review/config-review.jpg"],
+    "motion_frames": ["production/noir/review/motion-review.jpg", "public/assets/noir/video/awakening.mp4"],
+    "rounds": 2,
+    "blockers_open": 0,
+    "quality_issues_open": ["Las diferencias pequeñas entre tomas independientes permanecen dentro de la continuidad de un prototipo conceptual."]
+  },
+  "checks": [
+    {"name":"visual-quality","status":"PASS","evidence":"Hoja de contacto de los siete capítulos, exteriores, macros, retratos y diagramas. Ver docs/production/VISUAL_QA.md."},
+    {"name":"media-integrity","status":"PASS","evidence":"build_manifest.py y comprobación independiente de hashes, archivos, pesos y dimensiones de 123 medios."},
+    {"name":"motion-review","status":"PASS","evidence":"review_media.py decodificó seis clips y registró inicio, medio y final horizontal y vertical."},
+    {"name":"security-review","status":"PASS","evidence":"Control de SVG estáticos sin scripts, handlers o referencias externas, fuentes conservadas fuera de public y paquetes sin modelos importados."},
+    {"name":"configurator","status":"PASS","evidence":"18 combinaciones 836 × 470, validadas por ruta, dimensión, diferencia de píxeles y contacto."},
+    {"name":"web-integration","status":"NOT_RUN","evidence":"El encargo entrega medios y contratos. Las pruebas de interfaz y Core Web Vitals requieren la landing futura."}
+  ],
+  "scope_exclusions": [
+    "Marcadores de capabilities describen software entregado. La producción incluye movimiento audiovisual, sin runtime web.",
+    "Implementación de interfaz, servicio, datos y despliegue a cargo de otro encargo."
+  ],
+  "limitations": [
+    "Sin malla bajo control, GLB ni movimiento físico 3D. El configurador usa vistas discretas y la cámara usa composición 2.5D.",
+    "Las especificaciones, flujo y despiece describen un vehículo ficticio. Ver VEHICLE_BIBLE.md."
+  ]
+}

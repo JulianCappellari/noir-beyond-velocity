@@ -1,0 +1,50 @@
+/* ───────── 01 The Awakening ───────── */
+.hero-pin { height: 100svh; min-height: 560px; }
+.hero-media { position: absolute; inset: 0; }
+.hero-scrim { position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg, rgb(11 12 15 / 0.7) 0%, rgb(11 12 15 / 0) 48%), linear-gradient(0deg, rgb(11 12 15 / 0.85) 0%, rgb(11 12 15 / 0) 26%); }
+html.cinema .hero-reveal { opacity: 0; }
+
+.hero-copy { position: absolute; z-index: 5; left: var(--pad); top: clamp(86px, 11svh, 140px); width: min(46vw, 640px); display: grid; gap: clamp(14px, 2.2svh, 24px); }
+.hero-title { font-size: clamp(76px, 11.5vw, 210px); font-weight: 600; letter-spacing: 0.01em; color: var(--bone); display: block; }
+.hero-title .hero-char { display: inline-block; }
+.hero-title .t-line { display: block; }
+.hero-title .t-sub { color: transparent; -webkit-text-stroke: 2px var(--silver); }
+/* "NØ1" lines up under NOIR through a soft line break and a different treatment */
+.hero-title { word-spacing: 0.02em; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+
+.hero-beat { pointer-events: none; position: absolute; z-index: 5; left: var(--pad); top: clamp(96px, 17svh, 190px); max-width: min(560px, 80vw); opacity: 0; }
+.hero-beat .display { font-size: clamp(44px, 6.4vw, 108px); line-height: 0.9; font-weight: 500; }
+.hero-beat-rule { display: block; width: 120px; height: 3px; background: var(--signal); margin-bottom: 22px; transform-origin: 0 50%; transform: skewX(-35deg); }
+.beat-sub { margin-top: 18px; color: var(--silver); max-width: 36ch; font-size: 17px; }
+
+.hero-specs { position: absolute; z-index: 5; right: var(--pad); bottom: clamp(24px, 4.5svh, 48px); display: flex; gap: clamp(16px, 3vw, 44px); list-style: none; margin: 0; padding: 0; align-items: baseline; }
+.hero-specs li { font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--silver); display: flex; align-items: baseline; gap: 6px; }
+.hero-specs li b { font-family: var(--font-display); font-weight: 600; font-size: clamp(30px, 3.4vw, 52px); color: var(--bone); letter-spacing: 0; }
+.hero-specs li span { margin-left: 4px; color: var(--titanium); }
+.hero-specs .spec-note { border-left: 1px solid var(--line); padding-left: 16px; color: var(--silver); letter-spacing: 0.14em; }
+
+.scroll-cue { position: absolute; z-index: 5; left: var(--pad); bottom: clamp(24px, 4.5svh, 48px); display: flex; align-items: center; gap: 14px; font-size: 13px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--silver); }
+.scroll-cue i { display: block; width: 64px; height: 1px; background: linear-gradient(90deg, var(--signal), transparent); transform-origin: 0 50%; animation: cue 2.2s var(--ease-cut) infinite; }
+@keyframes cue { 0% { transform: scaleX(0); } 55% { transform: scaleX(1); } 100% { transform: scaleX(1); opacity: 0; } }
+
+@media (max-width: 767px) {
+  .hero-copy { width: calc(100% - 2 * var(--pad)); top: 84px; }
+  .hero-title { font-size: clamp(76px, 22vw, 130px); }
+  .hero-scrim { background: linear-gradient(180deg, rgb(11 12 15 / 0.78) 0%, rgb(11 12 15 / 0) 42%), linear-gradient(0deg, rgb(11 12 15 / 0.9) 0%, rgb(11 12 15 / 0) 30%); }
+  .hero-specs { left: var(--pad); right: var(--pad); justify-content: space-between; bottom: 64px; gap: 8px; }
+  .hero-specs li { flex-direction: column; align-items: flex-start; gap: 0; }
+  .hero-specs .spec-note { display: none; }
+  .scroll-cue { bottom: 22px; }
+  .hero-beat { top: 92px; }
+  .hero-actions .btn { min-height: 48px; padding: 0 20px; font-size: 16px; }
+}
+.hero-beat-static { display: none; padding: 48px var(--pad); background: var(--obsidian); }
+.hero-beat-static .display { font-size: clamp(36px, 5vw, 72px); line-height: 0.95; }
+html:not(.cinema) .hero-beat { display: none; }
+html:not(.cinema) .hero-beat-static { display: block; }
+
+.hero-ignite { display: none; }
+html.cinema .hero-ignite { display: grid; position: absolute; z-index: 7; inset: 0; place-content: center; justify-items: center; gap: 22px; pointer-events: none; opacity: 0; }
+.ignite-line { display: block; width: 180px; height: 2px; background: linear-gradient(90deg, transparent, var(--signal), #fff, var(--signal), transparent); box-shadow: 0 0 20px rgb(240 69 93 / 0.8); transform-origin: 50% 50%; }

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 355 88" role="img" aria-labelledby="brand">
+  <title id="brand">NOIR</title>
+  <g fill="#111216">
+      <path d="M12 72V16h8l64 49V16h9v56h-8L21 23v49Z"/>
+      <path fill-rule="evenodd" d="M116 27l11-11h66l11 11v34l-11 11h-66l-11-11Zm9 4v26l6 6h58l6-6V31l-6-6h-58Z"/>
+      <path d="M226 16h10v56h-10Z"/>
+      <path fill-rule="evenodd" d="M259 16h64l13 12v14l-11 11 18 19h-13l-20-21h-42v21h-9Zm9 9v17h51l8-5v-5l-8-7Z"/>
+    </g>
+</svg>

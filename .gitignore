@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+docs/visual-review/tmp
+test-results
+playwright-report
+.impeccable
+# visual QA: keep the contact sheets and state shots, drop the per-sample captures
+docs/visual-review/desktop/*.png
+docs/visual-review/mobile/*.png
+!docs/visual-review/desktop/sheet-*.png
+!docs/visual-review/mobile/sheet-*.png
+docs/visual-review/tmp

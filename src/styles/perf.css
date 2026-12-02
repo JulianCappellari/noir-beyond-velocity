@@ -1,0 +1,34 @@
+/* ───────── 03 Unleash Performance ───────── */
+.perf { background: #050608; }
+.perf-pin { min-height: 0; overflow: visible; }
+.perf-media { position: relative; aspect-ratio: 16 / 9; }
+.perf-scrim { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(0deg, rgb(5 6 8 / 0.8), rgb(5 6 8 / 0) 45%), linear-gradient(180deg, rgb(5 6 8 / 0.6), rgb(5 6 8 / 0) 30%); }
+.perf-headline { font-size: clamp(56px, 11vw, 190px); padding: 40px var(--pad) 8px; display: grid; gap: 14px; }
+.perf-hud { padding: 8px var(--pad) 64px; display: grid; gap: 24px; }
+.perf-readout { display: flex; align-items: baseline; gap: 14px; font-family: var(--font-display); font-weight: 600; }
+.perf-num { font-size: clamp(90px, 16vw, 260px); line-height: 0.8; font-variant-numeric: tabular-nums; }
+.perf-unit { font-size: clamp(24px, 3vw, 44px); letter-spacing: 0.14em; text-transform: uppercase; color: var(--silver); }
+.perf-metrics { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 14px 36px; }
+.perf-metric { display: grid; gap: 2px; padding-left: 18px; border-left: 3px solid var(--crimson); }
+.perf-metric b { font-family: var(--font-display); font-size: clamp(30px, 3.6vw, 56px); font-weight: 600; line-height: 1; }
+.perf-metric span { font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--silver); }
+
+html.cinema .perf-pin { height: 100svh; min-height: 560px; overflow: clip; }
+html.cinema .perf-media { position: absolute; inset: 0; aspect-ratio: auto; }
+html.cinema .perf-headline { position: absolute; z-index: 5; left: 0; top: clamp(82px, 13svh, 150px); padding: 0 0 0 var(--pad); white-space: nowrap; font-size: clamp(110px, 21vw, 380px); line-height: 0.8; transform-origin: 0 50%; will-change: transform; display: block; color: transparent; -webkit-text-stroke: 2px rgb(237 238 240 / 0.85); font-weight: 600; opacity: 0; }
+html.cinema .perf-headline .eyebrow { display: block; -webkit-text-stroke: 0; color: var(--silver); margin-bottom: 18px; font-size: 14px; line-height: 1.4; }
+html.cinema .perf-hud { position: absolute; z-index: 6; inset: auto var(--pad) clamp(28px, 6svh, 64px) var(--pad); padding: 0; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; opacity: 0; }
+html.cinema .perf-num { font-size: clamp(110px, 17vw, 280px); text-shadow: 0 6px 60px rgb(0 0 0 / 0.7); min-width: 3ch; display: inline-block; }
+html.cinema .perf-metrics { flex-direction: column; gap: 14px; align-items: flex-start; }
+html.cinema .perf-metric { opacity: 0.35; transition: opacity 0.4s, border-color 0.4s, transform 0.5s var(--ease-out); background: linear-gradient(90deg, rgb(11 12 15 / 0.7), rgb(11 12 15 / 0)); padding-block: 4px; }
+html.cinema .perf-metric.on { opacity: 1; border-color: var(--signal); transform: translateX(-6px); }
+html.cinema .perf-note { flex-basis: 100%; }
+html.cinema .perf-fade { display: block; }
+.perf-fade { display: none; }
+
+@media (max-width: 767px) {
+  html.cinema .perf-hud { flex-direction: column; align-items: flex-start; }
+  html.cinema .perf-metrics { flex-direction: row; flex-wrap: wrap; gap: 10px 22px; }
+  html.cinema .perf-num { font-size: clamp(96px, 30vw, 160px); }
+  html.cinema .perf-headline { font-size: clamp(120px, 44vw, 220px); top: 84px; }
+}

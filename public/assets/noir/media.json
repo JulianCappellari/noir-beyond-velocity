@@ -1,0 +1,1744 @@
+{
+  "version": 1,
+  "name": "NOIR NØ1",
+  "baseUrl": "/assets/noir/",
+  "chapters": {
+    "awakening": {
+      "poster": "hero/awakening-poster.webp",
+      "desktop": "hero/awakening-desktop.webp",
+      "mobile": "mobile/awakening.webp",
+      "mobileSmall": "mobile/awakening-432.webp",
+      "video": "video/awakening.mp4",
+      "mobileVideo": "video/awakening-mobile.mp4",
+      "motionPoster": "sequences/awakening/key-119-revealed.webp",
+      "mobileMotionPoster": "mobile/awakening-motion-revealed.webp",
+      "front": "hero/frontal.webp"
+    },
+    "sculpted-by-speed": {
+      "primary": "exterior/profile.webp",
+      "gallery": [
+        "details/headlight-macro.webp",
+        "details/aero-macro.webp",
+        "details/wheel-macro.webp",
+        "details/diffuser-macro.webp"
+      ]
+    },
+    "unleash-performance": {
+      "desktop": "performance/night-circuit.webp",
+      "mobile": "mobile/performance.webp",
+      "poster": "performance/night-poster.webp",
+      "video": "video/night-circuit.mp4",
+      "mobileVideo": "video/night-circuit-mobile.mp4",
+      "motionPoster": "sequences/night-circuit/key-000-entry.webp",
+      "mobileMotionPoster": "mobile/night-circuit-motion-entry.webp"
+    },
+    "the-cockpit": {
+      "desktop": "cockpit/cabin.webp",
+      "mobile": "mobile/cockpit.webp",
+      "gallery": [
+        "cockpit/controls-macro.webp",
+        "cockpit/instrumentation.webp",
+        "cockpit/materials-macro.webp",
+        "cockpit/seat-material.webp"
+      ]
+    },
+    "engineered-to-perfection": {
+      "primary": "engineering/technical-profile.svg",
+      "gallery": [
+        "engineering/aero-flow.svg",
+        "engineering/architecture-study.svg",
+        "engineering/ortho-front.webp",
+        "engineering/ortho-side.webp",
+        "engineering/ortho-rear-study.webp",
+        "engineering/ortho-rear-three.webp"
+      ]
+    },
+    "configure-your-noir": {
+      "primary": "configurator/front-three/obsidian-forged.webp"
+    },
+    "the-final-statement": {
+      "desktop": "exterior/final-statement.webp",
+      "mobile": "mobile/final-statement.webp",
+      "mobileSmall": "mobile/final-statement-432.webp",
+      "poster": "video/final-statement-poster.webp",
+      "video": "video/final-statement.mp4",
+      "mobileVideo": "video/final-statement-mobile.mp4",
+      "motionPoster": "sequences/final-statement/key-000-entry.webp",
+      "mobileMotionPoster": "mobile/final-statement-motion-entry.webp"
+    }
+  },
+  "configurator": {
+    "angles": [
+      "front-three",
+      "side",
+      "rear-three"
+    ],
+    "paints": [
+      "obsidian",
+      "titanium",
+      "crimson"
+    ],
+    "wheels": [
+      "forged",
+      "machined"
+    ],
+    "defaults": {
+      "angle": "front-three",
+      "paint": "obsidian",
+      "wheel": "forged"
+    },
+    "urlPattern": "/assets/noir/configurator/{angle}/{paint}-{wheel}.webp",
+    "maskPattern": "/assets/noir/configurator/masks/{angle}-{channel}.png",
+    "maskChannels": [
+      "paint",
+      "rims"
+    ]
+  },
+  "awakeningScrub": [
+    {
+      "frame": 0,
+      "timeSeconds": 0.0,
+      "url": "/assets/noir/sequences/awakening/scrub/000.webp"
+    },
+    {
+      "frame": 4,
+      "timeSeconds": 0.16666666666666666,
+      "url": "/assets/noir/sequences/awakening/scrub/004.webp"
+    },
+    {
+      "frame": 8,
+      "timeSeconds": 0.3333333333333333,
+      "url": "/assets/noir/sequences/awakening/scrub/008.webp"
+    },
+    {
+      "frame": 12,
+      "timeSeconds": 0.5,
+      "url": "/assets/noir/sequences/awakening/scrub/012.webp"
+    },
+    {
+      "frame": 16,
+      "timeSeconds": 0.6666666666666666,
+      "url": "/assets/noir/sequences/awakening/scrub/016.webp"
+    },
+    {
+      "frame": 20,
+      "timeSeconds": 0.8333333333333334,
+      "url": "/assets/noir/sequences/awakening/scrub/020.webp"
+    },
+    {
+      "frame": 24,
+      "timeSeconds": 1.0,
+      "url": "/assets/noir/sequences/awakening/scrub/024.webp"
+    },
+    {
+      "frame": 28,
+      "timeSeconds": 1.1666666666666667,
+      "url": "/assets/noir/sequences/awakening/scrub/028.webp"
+    },
+    {
+      "frame": 32,
+      "timeSeconds": 1.3333333333333333,
+      "url": "/assets/noir/sequences/awakening/scrub/032.webp"
+    },
+    {
+      "frame": 36,
+      "timeSeconds": 1.5,
+      "url": "/assets/noir/sequences/awakening/scrub/036.webp"
+    },
+    {
+      "frame": 40,
+      "timeSeconds": 1.6666666666666667,
+      "url": "/assets/noir/sequences/awakening/scrub/040.webp"
+    },
+    {
+      "frame": 44,
+      "timeSeconds": 1.8333333333333333,
+      "url": "/assets/noir/sequences/awakening/scrub/044.webp"
+    },
+    {
+      "frame": 48,
+      "timeSeconds": 2.0,
+      "url": "/assets/noir/sequences/awakening/scrub/048.webp"
+    },
+    {
+      "frame": 52,
+      "timeSeconds": 2.1666666666666665,
+      "url": "/assets/noir/sequences/awakening/scrub/052.webp"
+    },
+    {
+      "frame": 56,
+      "timeSeconds": 2.3333333333333335,
+      "url": "/assets/noir/sequences/awakening/scrub/056.webp"
+    },
+    {
+      "frame": 60,
+      "timeSeconds": 2.5,
+      "url": "/assets/noir/sequences/awakening/scrub/060.webp"
+    },
+    {
+      "frame": 64,
+      "timeSeconds": 2.6666666666666665,
+      "url": "/assets/noir/sequences/awakening/scrub/064.webp"
+    },
+    {
+      "frame": 68,
+      "timeSeconds": 2.8333333333333335,
+      "url": "/assets/noir/sequences/awakening/scrub/068.webp"
+    },
+    {
+      "frame": 72,
+      "timeSeconds": 3.0,
+      "url": "/assets/noir/sequences/awakening/scrub/072.webp"
+    },
+    {
+      "frame": 76,
+      "timeSeconds": 3.1666666666666665,
+      "url": "/assets/noir/sequences/awakening/scrub/076.webp"
+    },
+    {
+      "frame": 80,
+      "timeSeconds": 3.3333333333333335,
+      "url": "/assets/noir/sequences/awakening/scrub/080.webp"
+    },
+    {
+      "frame": 84,
+      "timeSeconds": 3.5,
+      "url": "/assets/noir/sequences/awakening/scrub/084.webp"
+    },
+    {
+      "frame": 88,
+      "timeSeconds": 3.6666666666666665,
+      "url": "/assets/noir/sequences/awakening/scrub/088.webp"
+    },
+    {
+      "frame": 92,
+      "timeSeconds": 3.8333333333333335,
+      "url": "/assets/noir/sequences/awakening/scrub/092.webp"
+    },
+    {
+      "frame": 96,
+      "timeSeconds": 4.0,
+      "url": "/assets/noir/sequences/awakening/scrub/096.webp"
+    },
+    {
+      "frame": 100,
+      "timeSeconds": 4.166666666666667,
+      "url": "/assets/noir/sequences/awakening/scrub/100.webp"
+    },
+    {
+      "frame": 104,
+      "timeSeconds": 4.333333333333333,
+      "url": "/assets/noir/sequences/awakening/scrub/104.webp"
+    },
+    {
+      "frame": 108,
+      "timeSeconds": 4.5,
+      "url": "/assets/noir/sequences/awakening/scrub/108.webp"
+    },
+    {
+      "frame": 112,
+      "timeSeconds": 4.666666666666667,
+      "url": "/assets/noir/sequences/awakening/scrub/112.webp"
+    },
+    {
+      "frame": 116,
+      "timeSeconds": 4.833333333333333,
+      "url": "/assets/noir/sequences/awakening/scrub/116.webp"
+    },
+    {
+      "frame": 119,
+      "timeSeconds": 4.958333333333333,
+      "url": "/assets/noir/sequences/awakening/scrub/119.webp"
+    }
+  ],
+  "assets": {
+    "cockpit/cabin.webp": {
+      "url": "/assets/noir/cockpit/cabin.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 85096,
+      "sha256": "d05dc065f3440d2d59b0b65d470a8eaca1b79e2141506351c7a8a0bb5d41506d",
+      "width": 1440,
+      "height": 810,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/cockpit.png"
+    },
+    "cockpit/controls-macro.webp": {
+      "url": "/assets/noir/cockpit/controls-macro.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 113708,
+      "sha256": "edd787a96a5293c1fa1eceec113da7a62d7bf2f6606be3e8804f95ce94428e0c",
+      "width": 1250,
+      "height": 938,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/cockpit-controls.png"
+    },
+    "cockpit/instrumentation.webp": {
+      "url": "/assets/noir/cockpit/instrumentation.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 22734,
+      "sha256": "1d87d13165f6f40fbc368b00164aa5d2eea1dee1dc58acbf05cb0dbe6a4a30f9",
+      "width": 1020,
+      "height": 226,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/cockpit.png"
+    },
+    "cockpit/materials-macro.webp": {
+      "url": "/assets/noir/cockpit/materials-macro.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 97850,
+      "sha256": "4c19cc7efb6f3ea823d1d20d1caa88a2766a788a19aab7d49e259a2f2d018b83",
+      "width": 1250,
+      "height": 938,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/cockpit-materials.png"
+    },
+    "cockpit/seat-material.webp": {
+      "url": "/assets/noir/cockpit/seat-material.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 44690,
+      "sha256": "da8da02159114223710b7d7acdff08b675d9b79af309da2539f8a5c9c8994654",
+      "width": 1012,
+      "height": 527,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/cockpit.png"
+    },
+    "cockpit/wheel-controls.webp": {
+      "url": "/assets/noir/cockpit/wheel-controls.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 40848,
+      "sha256": "eaf2b310cb48dd3e92cbb01f767f975e9f4e580f9dc9798b492ef8449070757f",
+      "width": 836,
+      "height": 537,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/cockpit.png"
+    },
+    "configurator/front-three/crimson-forged.webp": {
+      "url": "/assets/noir/configurator/front-three/crimson-forged.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 31682,
+      "sha256": "202337bdbc20fe453f405b916b7b6c881d600d7f614510ecec15631025ddf312",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-front-three.png + tools/prepare_stills.py"
+    },
+    "configurator/front-three/crimson-machined.webp": {
+      "url": "/assets/noir/configurator/front-three/crimson-machined.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 32542,
+      "sha256": "898acd8c0ba83b218bf833880a50b1814e735d36f1f1efbf8901168c07802762",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-front-three.png + tools/prepare_stills.py"
+    },
+    "configurator/front-three/obsidian-forged.webp": {
+      "url": "/assets/noir/configurator/front-three/obsidian-forged.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 28248,
+      "sha256": "2a2d80b4787c4c10ad1b5995662764dc19590d5354909fd8cc5bc90ef79ba26f",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-front-three.png + tools/prepare_stills.py"
+    },
+    "configurator/front-three/obsidian-machined.webp": {
+      "url": "/assets/noir/configurator/front-three/obsidian-machined.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 29142,
+      "sha256": "28e53497d2b489c422fe1d83ea969195bb0975c781efc3deb970539c3da9a5e0",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-front-three.png + tools/prepare_stills.py"
+    },
+    "configurator/front-three/titanium-forged.webp": {
+      "url": "/assets/noir/configurator/front-three/titanium-forged.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 31100,
+      "sha256": "b697affc72896b537d4dc5d7891035e6f7d7054b4c4bb7647bf3a04a6c57b63f",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-front-three.png + tools/prepare_stills.py"
+    },
+    "configurator/front-three/titanium-machined.webp": {
+      "url": "/assets/noir/configurator/front-three/titanium-machined.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 32426,
+      "sha256": "3cce9887df078af791e189d741e4eefaa721c489cb075492b2ea9806096ef4b7",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-front-three.png + tools/prepare_stills.py"
+    },
+    "configurator/masks/front-three-paint.png": {
+      "url": "/assets/noir/configurator/masks/front-three-paint.png",
+      "status": "FINAL",
+      "mime": "image/png",
+      "bytes": 11258,
+      "sha256": "ef41fefe7f8e89869370fc1309dbd57c26ab22bb5b79073d29e7b3241d9dba0c",
+      "width": 836,
+      "height": 470,
+      "mode": "L",
+      "alpha": false,
+      "productionSource": "masters/ref-front-three.png + tools/prepare_stills.py"
+    },
+    "configurator/masks/front-three-rims.png": {
+      "url": "/assets/noir/configurator/masks/front-three-rims.png",
+      "status": "FINAL",
+      "mime": "image/png",
+      "bytes": 5101,
+      "sha256": "a7e0844bb22fdb229278c0db4e7e79a3f66fdd9ff0693fff016774a8977bef08",
+      "width": 836,
+      "height": 470,
+      "mode": "L",
+      "alpha": false,
+      "productionSource": "masters/ref-front-three.png + tools/prepare_stills.py"
+    },
+    "configurator/masks/rear-three-paint.png": {
+      "url": "/assets/noir/configurator/masks/rear-three-paint.png",
+      "status": "FINAL",
+      "mime": "image/png",
+      "bytes": 12292,
+      "sha256": "7ae64af0052ef3f722972022ae1f68d6096afad370c2eba3b83b403f08a07307",
+      "width": 836,
+      "height": 470,
+      "mode": "L",
+      "alpha": false,
+      "productionSource": "masters/ref-rear-three.png + tools/prepare_stills.py"
+    },
+    "configurator/masks/rear-three-rims.png": {
+      "url": "/assets/noir/configurator/masks/rear-three-rims.png",
+      "status": "FINAL",
+      "mime": "image/png",
+      "bytes": 5392,
+      "sha256": "c3601c414714879d1acef03057ecef6132ea771366428ffd8d37ccdd6d873ba3",
+      "width": 836,
+      "height": 470,
+      "mode": "L",
+      "alpha": false,
+      "productionSource": "masters/ref-rear-three.png + tools/prepare_stills.py"
+    },
+    "configurator/masks/side-paint.png": {
+      "url": "/assets/noir/configurator/masks/side-paint.png",
+      "status": "FINAL",
+      "mime": "image/png",
+      "bytes": 12365,
+      "sha256": "41b612461e918d1e12b3309dd5fb86cf7bc97a1744702bd15ded4e3459d2708b",
+      "width": 836,
+      "height": 470,
+      "mode": "L",
+      "alpha": false,
+      "productionSource": "masters/ref-side.png + tools/prepare_stills.py"
+    },
+    "configurator/masks/side-rims.png": {
+      "url": "/assets/noir/configurator/masks/side-rims.png",
+      "status": "FINAL",
+      "mime": "image/png",
+      "bytes": 5688,
+      "sha256": "4fe7e04664dcb3d490f8f73fcc7af3bbd6251c0fb16a0a28e0889af7131c7ba2",
+      "width": 836,
+      "height": 470,
+      "mode": "L",
+      "alpha": false,
+      "productionSource": "masters/ref-side.png + tools/prepare_stills.py"
+    },
+    "configurator/rear-three/crimson-forged.webp": {
+      "url": "/assets/noir/configurator/rear-three/crimson-forged.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 29268,
+      "sha256": "2d54b8fad80bc5bd87e21b18673509fb9f3cb87537f7768e987ae55971d06a7b",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-rear-three.png + tools/prepare_stills.py"
+    },
+    "configurator/rear-three/crimson-machined.webp": {
+      "url": "/assets/noir/configurator/rear-three/crimson-machined.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 30978,
+      "sha256": "f49215fbd47f59145ee45b6dba172656466a306a7546a8367c9ffee0d05d4315",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-rear-three.png + tools/prepare_stills.py"
+    },
+    "configurator/rear-three/obsidian-forged.webp": {
+      "url": "/assets/noir/configurator/rear-three/obsidian-forged.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 26790,
+      "sha256": "3fae1fe998a38e1e8e9b2849bad58adda48b7c777c3f2d63fa55a7fcce6a12ef",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-rear-three.png + tools/prepare_stills.py"
+    },
+    "configurator/rear-three/obsidian-machined.webp": {
+      "url": "/assets/noir/configurator/rear-three/obsidian-machined.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 28226,
+      "sha256": "dab216e9729c0bd77f8143a7b6c70a794a6fa5fec6542a36ed4a3ac4cbef47f6",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-rear-three.png + tools/prepare_stills.py"
+    },
+    "configurator/rear-three/titanium-forged.webp": {
+      "url": "/assets/noir/configurator/rear-three/titanium-forged.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 29298,
+      "sha256": "7fd0bfd384ec5f2850bc410502b890f7531114aa8601638cc21028f01da57c25",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-rear-three.png + tools/prepare_stills.py"
+    },
+    "configurator/rear-three/titanium-machined.webp": {
+      "url": "/assets/noir/configurator/rear-three/titanium-machined.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 30918,
+      "sha256": "ec04065f844be911a91ea1a91e9572a8ac565cdc7a5a87048becdba8cb2464da",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-rear-three.png + tools/prepare_stills.py"
+    },
+    "configurator/side/crimson-forged.webp": {
+      "url": "/assets/noir/configurator/side/crimson-forged.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 28622,
+      "sha256": "09de779846ca4ec81f189a1cc90ef8d29f39cf4ea342ec649d0800d260e81179",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-side.png + tools/prepare_stills.py"
+    },
+    "configurator/side/crimson-machined.webp": {
+      "url": "/assets/noir/configurator/side/crimson-machined.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 29894,
+      "sha256": "0cc46d9ab47e8656738da94bda3d916252ee9ec673b019a6e3b505071c4b6bf8",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-side.png + tools/prepare_stills.py"
+    },
+    "configurator/side/obsidian-forged.webp": {
+      "url": "/assets/noir/configurator/side/obsidian-forged.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 25182,
+      "sha256": "7debd8d4b3a528fd90fbb9945f482560fe3b6192332c05a9c9b449dc32aba8a9",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-side.png + tools/prepare_stills.py"
+    },
+    "configurator/side/obsidian-machined.webp": {
+      "url": "/assets/noir/configurator/side/obsidian-machined.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 26502,
+      "sha256": "4cf5e139f5f27f730069aec84578c56eec357370723eb98d62ca92a990f6221c",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-side.png + tools/prepare_stills.py"
+    },
+    "configurator/side/titanium-forged.webp": {
+      "url": "/assets/noir/configurator/side/titanium-forged.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 28914,
+      "sha256": "896055676973c66f69c092e47ecb584ae1665076d30e671e3bf26a7ece69c9a4",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-side.png + tools/prepare_stills.py"
+    },
+    "configurator/side/titanium-machined.webp": {
+      "url": "/assets/noir/configurator/side/titanium-machined.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 30058,
+      "sha256": "4de02ca18808e4a1e0b5ac603e41ab50d4bbd0f0ad5dbe8c84dddc40a272a80c",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-side.png + tools/prepare_stills.py"
+    },
+    "details/aero-macro.webp": {
+      "url": "/assets/noir/details/aero-macro.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 96942,
+      "sha256": "0d3b0b8590f6696ccab41d34dc9c3c4c2e5428c0e31d5550bc2c8396eeab6a61",
+      "width": 1250,
+      "height": 938,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/aero-macro.png"
+    },
+    "details/diffuser-macro.webp": {
+      "url": "/assets/noir/details/diffuser-macro.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 98244,
+      "sha256": "cd873c0e52f21deef15b45b5dc17bcd7e711458c15b17ba111736e8654631b3a",
+      "width": 1250,
+      "height": 938,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/diffuser-macro.png"
+    },
+    "details/headlight-macro.webp": {
+      "url": "/assets/noir/details/headlight-macro.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 121726,
+      "sha256": "b610dbdfe8446f32782141503eb7037f1eff63508aae981ad4e5dab6fe2952a1",
+      "width": 1250,
+      "height": 938,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/headlight-macro.png"
+    },
+    "details/light-signature.webp": {
+      "url": "/assets/noir/details/light-signature.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 2352,
+      "sha256": "aed15a861429a5b666dc47ebe0e3139b8482152a15cd4287fb53a258efc3a73b",
+      "width": 141,
+      "height": 95,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-front-three.png"
+    },
+    "details/rear-signature.webp": {
+      "url": "/assets/noir/details/rear-signature.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 5726,
+      "sha256": "56ea5a0b37630235ff40bc9667e2752774e332c1ecc42431691110fcef8c55d7",
+      "width": 330,
+      "height": 172,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-rear-three.png"
+    },
+    "details/wheel-macro.webp": {
+      "url": "/assets/noir/details/wheel-macro.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 108676,
+      "sha256": "6b86d598a596a712e5aac6f6ddd5f10bbf19842242ec7986b36fe69db1a43920",
+      "width": 1250,
+      "height": 938,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/wheel-macro.png"
+    },
+    "engineering/aero-flow.svg": {
+      "url": "/assets/noir/engineering/aero-flow.svg",
+      "status": "FINAL",
+      "mime": "image/svg+xml",
+      "bytes": 4705,
+      "sha256": "fb9770cb51dfcc29f85cc084ef60db6d8d5698a40daa4e02d72541ce7ea1a7a8",
+      "width": 1200,
+      "height": 690,
+      "productionSource": "tools/prepare_graphics.py"
+    },
+    "engineering/architecture-study.svg": {
+      "url": "/assets/noir/engineering/architecture-study.svg",
+      "status": "FINAL",
+      "mime": "image/svg+xml",
+      "bytes": 5627,
+      "sha256": "c6b86e75bae3437c376492234d9b3c2eaf9ad066fe90f5520ee475f77f3465aa",
+      "width": 1200,
+      "height": 740,
+      "productionSource": "tools/prepare_graphics.py"
+    },
+    "engineering/noir-emblem.svg": {
+      "url": "/assets/noir/engineering/noir-emblem.svg",
+      "status": "FINAL",
+      "mime": "image/svg+xml",
+      "bytes": 223,
+      "sha256": "ee04b01474eb02d2baddca2da492569d780cbc45eba9e76345e74ab0690709df",
+      "width": 96,
+      "height": 96,
+      "productionSource": "tools/prepare_graphics.py"
+    },
+    "engineering/noir-wordmark-dark.svg": {
+      "url": "/assets/noir/engineering/noir-wordmark-dark.svg",
+      "status": "FINAL",
+      "mime": "image/svg+xml",
+      "bytes": 500,
+      "sha256": "018cf1225ac8c56ee3c820d46b56c7d0e6b785257644802efab47428640f985b",
+      "width": 355,
+      "height": 88,
+      "productionSource": "tools/prepare_graphics.py"
+    },
+    "engineering/noir-wordmark.svg": {
+      "url": "/assets/noir/engineering/noir-wordmark.svg",
+      "status": "FINAL",
+      "mime": "image/svg+xml",
+      "bytes": 500,
+      "sha256": "0cdc578b62994b62be06221e468d858f44e5613d012276b9f7bbe5d8e41342c1",
+      "width": 355,
+      "height": 88,
+      "productionSource": "tools/prepare_graphics.py"
+    },
+    "engineering/ortho-front.webp": {
+      "url": "/assets/noir/engineering/ortho-front.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 18540,
+      "sha256": "15206c6c2a9bc8bb0d887221ca11ede61d52e7cd04476612f94285aa4199cb39",
+      "width": 836,
+      "height": 471,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-front.png"
+    },
+    "engineering/ortho-rear-study.webp": {
+      "url": "/assets/noir/engineering/ortho-rear-study.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 33654,
+      "sha256": "f99465a46c39ea8d593753ba22569110f975a9bf58daee35934599da7fd0b502",
+      "width": 1200,
+      "height": 675,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/rear-ortho.png"
+    },
+    "engineering/ortho-rear-three.webp": {
+      "url": "/assets/noir/engineering/ortho-rear-three.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 20434,
+      "sha256": "89609a43f0356950e63b62292828e0ed7820109d80d587633ee2f350430d93dc",
+      "width": 836,
+      "height": 471,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-rear-three.png"
+    },
+    "engineering/ortho-side.webp": {
+      "url": "/assets/noir/engineering/ortho-side.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 19020,
+      "sha256": "3c5fb121590fea5da63cae33b10cc2f9819c18d3302424323332eafba2216193",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-side.png"
+    },
+    "engineering/technical-profile.svg": {
+      "url": "/assets/noir/engineering/technical-profile.svg",
+      "status": "FINAL",
+      "mime": "image/svg+xml",
+      "bytes": 4358,
+      "sha256": "c9e2bfead6aede769ce34ade57b7ef578f6845075073e2946f441fcf1bb57ed3",
+      "width": 1200,
+      "height": 690,
+      "productionSource": "tools/prepare_graphics.py"
+    },
+    "engineering/vehicle-reference.webp": {
+      "url": "/assets/noir/engineering/vehicle-reference.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 63514,
+      "sha256": "06a72d3cc56aaf85cce3e7452901e1895d111511fe8dfb3b641d9e9c5f6a1470",
+      "width": 1440,
+      "height": 810,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/vehicle-master.png"
+    },
+    "exterior/final-statement.webp": {
+      "url": "/assets/noir/exterior/final-statement.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 54008,
+      "sha256": "774f13e578d3f24d44dd73895b22b26ba99542eab03f16693684cddeefec1636",
+      "width": 1600,
+      "height": 900,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/closing.png"
+    },
+    "exterior/front-three.webp": {
+      "url": "/assets/noir/exterior/front-three.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 21976,
+      "sha256": "53c6d2dfd0ddd3190a04eff84bf3091fc7d3f4e17cdb4f0c25331390f04d8e71",
+      "width": 836,
+      "height": 470,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-front-three.png"
+    },
+    "exterior/profile.webp": {
+      "url": "/assets/noir/exterior/profile.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 54614,
+      "sha256": "650e2b9b0f95ff9a4bfc7f27f386c008028d706bf12527c9bc5dcb7fbe99ac83",
+      "width": 1440,
+      "height": 810,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/side.png"
+    },
+    "exterior/rear-three.webp": {
+      "url": "/assets/noir/exterior/rear-three.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 20434,
+      "sha256": "89609a43f0356950e63b62292828e0ed7820109d80d587633ee2f350430d93dc",
+      "width": 836,
+      "height": 471,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "masters/ref-rear-three.png"
+    },
+    "hero/awakening-1280.webp": {
+      "url": "/assets/noir/hero/awakening-1280.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 38604,
+      "sha256": "543a4be047a99c48a34cdd8c2a60ec59dabc823f556bc128f5bd5dadcd81e0e7",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png"
+    },
+    "hero/awakening-desktop.webp": {
+      "url": "/assets/noir/hero/awakening-desktop.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 67520,
+      "sha256": "02152b5396d48f0c98fdd940b4e2572de7cac0d12694f0f1cca63bd9acbd6782",
+      "width": 1600,
+      "height": 900,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png"
+    },
+    "hero/awakening-poster.webp": {
+      "url": "/assets/noir/hero/awakening-poster.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 22046,
+      "sha256": "74c9b94acd455634aae53547dda4e59105479ae189dcd615cf030acea5b60b72",
+      "width": 960,
+      "height": 540,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png"
+    },
+    "hero/frontal.webp": {
+      "url": "/assets/noir/hero/frontal.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 51274,
+      "sha256": "980924b5b8837f6ca55d1bbe61241a3d2f800cc8575ff89f67978282c537e36a",
+      "width": 1440,
+      "height": 810,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/front.png"
+    },
+    "mobile/awakening-432.webp": {
+      "url": "/assets/noir/mobile/awakening-432.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 7990,
+      "sha256": "41ac0f90ee55ca74ca3c98885607a3b34252b5f34c76f9a3610d28e502490604",
+      "width": 432,
+      "height": 576,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening-mobile.png"
+    },
+    "mobile/awakening-motion-revealed.webp": {
+      "url": "/assets/noir/mobile/awakening-motion-revealed.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 15580,
+      "sha256": "3f1e9dbba672779eda861f2199f712c6c464f712dc4bf8931b928ec04ade43c6",
+      "width": 720,
+      "height": 960,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "mobile/awakening-motion-silhouette.webp": {
+      "url": "/assets/noir/mobile/awakening-motion-silhouette.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 4516,
+      "sha256": "7b432c5714d885c86d1dde81ba8d84c0788f2a66f8c340bf00e92678aebeb0ed",
+      "width": 720,
+      "height": 960,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "mobile/awakening.webp": {
+      "url": "/assets/noir/mobile/awakening.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 29230,
+      "sha256": "252980e12f96f49e1df9c1d37207cf325b6f1edc0b8ca9f8927bca6ba09a40fe",
+      "width": 864,
+      "height": 1152,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening-mobile.png"
+    },
+    "mobile/cockpit.webp": {
+      "url": "/assets/noir/mobile/cockpit.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 34648,
+      "sha256": "1c6c13c439c0cf27a779c6f78bc401ff6894ea6bbed5ed5d5c012ac17a60bfb2",
+      "width": 864,
+      "height": 1152,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/cockpit.png"
+    },
+    "mobile/final-statement-432.webp": {
+      "url": "/assets/noir/mobile/final-statement-432.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 7536,
+      "sha256": "a5d76d63b0b1e111b6780b79ff3dd644ea4477ffd4ac66993a22f1d65c9b4dd5",
+      "width": 432,
+      "height": 576,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/closing-mobile.png"
+    },
+    "mobile/final-statement-motion-entry.webp": {
+      "url": "/assets/noir/mobile/final-statement-motion-entry.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 16992,
+      "sha256": "d8f67337744e248d0834717eb433f2063f2fc3bd53cdb18ed45cfdb49bfb336f",
+      "width": 720,
+      "height": 960,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/closing.png + tools/render_motion.py"
+    },
+    "mobile/final-statement-motion-outro.webp": {
+      "url": "/assets/noir/mobile/final-statement-motion-outro.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 12358,
+      "sha256": "693d35c23f8ae5e8fa4341fe18e4acfd80eca621c233eb68dea6b68abc952dd0",
+      "width": 720,
+      "height": 960,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/closing.png + tools/render_motion.py"
+    },
+    "mobile/final-statement.webp": {
+      "url": "/assets/noir/mobile/final-statement.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 24962,
+      "sha256": "4ad5803356aeea99937c7870eeabec3483d15cd370189a13b4a5d185a594908b",
+      "width": 864,
+      "height": 1152,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/closing-mobile.png"
+    },
+    "mobile/night-circuit-motion-entry.webp": {
+      "url": "/assets/noir/mobile/night-circuit-motion-entry.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 24114,
+      "sha256": "c8fe2353535eba9aab751c77f4f478cae6c24cf19926f220424011f045abeb9d",
+      "width": 720,
+      "height": 960,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/performance.png + tools/render_motion.py"
+    },
+    "mobile/night-circuit-motion-exit.webp": {
+      "url": "/assets/noir/mobile/night-circuit-motion-exit.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 23284,
+      "sha256": "42dbc009aef361fb58f673fc1054171cfdc7f099a478a1551e8994286c981b78",
+      "width": 720,
+      "height": 960,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/performance.png + tools/render_motion.py"
+    },
+    "mobile/performance.webp": {
+      "url": "/assets/noir/mobile/performance.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 31830,
+      "sha256": "d172128727d56b66dc64379867d91d2ff2fbce1b8f01ac58c29c270d513e467f",
+      "width": 864,
+      "height": 1152,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/performance.png"
+    },
+    "performance/night-circuit.webp": {
+      "url": "/assets/noir/performance/night-circuit.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 75028,
+      "sha256": "10f2d81631c7b8afdc59badc260c12d4aab818715ef0b3a90d39323b3b4ffc41",
+      "width": 1600,
+      "height": 900,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/performance.png"
+    },
+    "performance/night-poster.webp": {
+      "url": "/assets/noir/performance/night-poster.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 31754,
+      "sha256": "8c39e9cfdaf6863b63bbd9909ff7842cb80f39d3f2cf6dcc091e04bd04beb208",
+      "width": 960,
+      "height": 540,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/performance.png"
+    },
+    "sequences/awakening/key-000-silhouette.webp": {
+      "url": "/assets/noir/sequences/awakening/key-000-silhouette.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 7970,
+      "sha256": "b024246088ad39e186e8f9c6c30fc3826177469ee6ca7fc370f772065784c31c",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/key-022-edge.webp": {
+      "url": "/assets/noir/sequences/awakening/key-022-edge.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 12822,
+      "sha256": "5a1e16679d362461dd4b7afb99923641bada58ce6aa8968e1991090733cc1158",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/key-048-ignition.webp": {
+      "url": "/assets/noir/sequences/awakening/key-048-ignition.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 21876,
+      "sha256": "a51fcdefb0ec395440a3b1e2b12c1515a891989c566b3ad4bf1d4016b37cfb7c",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/key-067-sweep.webp": {
+      "url": "/assets/noir/sequences/awakening/key-067-sweep.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 23084,
+      "sha256": "6d056bf250c9e86e681e76a608e834de657dcf0bfea5be24efea49bff64c779a",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/key-089-body.webp": {
+      "url": "/assets/noir/sequences/awakening/key-089-body.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 29766,
+      "sha256": "81e226fc1c08b0665f4712634e7ee3306ea9092aa7aacbe9a45e2a733fe73443",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/key-119-revealed.webp": {
+      "url": "/assets/noir/sequences/awakening/key-119-revealed.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 38256,
+      "sha256": "bca529b211bb8ff8b35ef52e3658d1b669752c1687b64267ef6afb461aa14c15",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/000.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/000.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 2418,
+      "sha256": "45b455498f5419837ee2efd36326b91b944fcaa5d45def07f3f36e3b9e3d1703",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/004.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/004.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 2514,
+      "sha256": "5a02dcb060c774b62ad6ba95ea6b19db22327019131260ca427b50ee78b18704",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/008.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/008.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 2798,
+      "sha256": "66715062ebc5190444d0f57d94508f0d2d55301f7323a51dd867015c4c7d0afa",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/012.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/012.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 3078,
+      "sha256": "f8f21f30a5202c12adebf3b1338e26cbaab81afec9875a9c195c3cfafd829d48",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/016.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/016.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 3352,
+      "sha256": "7981b4f23b1285ad63aad78bd45a031fb0e8fd9b742bba88358de1572ce73c85",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/020.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/020.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 3700,
+      "sha256": "acf713ee1abdd84b2d04cf1f31a6e61efa92696d1b105a59cd9c483da532e4bd",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/024.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/024.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 4164,
+      "sha256": "72c31abe6908067bc2dbf75d8f332909e9da8768eb542bbb99c911d173275a6b",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/028.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/028.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 4608,
+      "sha256": "3055cb65c855bae747b31f4b2254b56c9c5220d5896f65e775ce3c61df407e4e",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/032.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/032.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 5030,
+      "sha256": "8e2a13f70a899ebef587f34ed7b27d0c9ef3898da61250338fe570394ea4d913",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/036.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/036.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 5386,
+      "sha256": "9ebaec29c22e92c81f410b8e413dbcba042a84efa198aa16d021b978f44430a4",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/040.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/040.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 5648,
+      "sha256": "d0bc998d49b326a6602a6eb239ac89d8ab13ce32be991e4a92d597a5184208ae",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/044.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/044.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 6406,
+      "sha256": "631ef5f7a00ba3ed86eec8ce8b9701c0af861d3c6c58b140ded9d5e991d3348e",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/048.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/048.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 7096,
+      "sha256": "f8e3aecf8d1e6ce86be481db24b0f7aa8e24324d00f0ee1a619b5f3e81d4a628",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/052.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/052.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 7338,
+      "sha256": "59e195d450846a9e478bfc2141f992fb4e9328cf5bbc1a406dca87a9a2fbb5e7",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/056.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/056.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 7246,
+      "sha256": "cf5c8385837ac09fda6c1f84c10916370d39e3a35878129e976d05586182d76f",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/060.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/060.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 7228,
+      "sha256": "3bcce0cb1aa18f885904e21d36ff4409968f53635dba443c5dbebc8bd05ff36f",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/064.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/064.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 7314,
+      "sha256": "d4c9b37532f4e51a441da4429c9642bff25308de4f641b96edaa2d81ba3b32f5",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/068.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/068.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 7286,
+      "sha256": "5802f7aaf042a9c5a3a6930d980d94bef00ba917ea0bda21c0b322eeeedcc289",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/072.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/072.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 7620,
+      "sha256": "0c6868f71b9be68e5ff8d2f321850b7285dfd1e9f048e638451892b16f95224c",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/076.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/076.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 7856,
+      "sha256": "3fd24b40dfdf233913eec98536381eeac42c1fd9c0e94da0cb49f420be4a753f",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/080.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/080.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 8180,
+      "sha256": "a832d9cc43372b579da863c0aa25180c3eb1eac9bdfd3f7f14e4d2fe6f6b1c91",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/084.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/084.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 8536,
+      "sha256": "b92ec2d6073a7e3fbe18663e9abe263e3de8991ae9c1ea0647400fe5b6a4487c",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/088.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/088.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 8810,
+      "sha256": "f078dcfa8a7c8d3f4710932deec709b08a402e3598f092ea27bf1ffd98d354f1",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/092.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/092.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 9388,
+      "sha256": "a508161bf2e67eaa84780321b63e0efaafd3ecb9db05daba15ac15e370049b36",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/096.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/096.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 10008,
+      "sha256": "3cc43deb095806327221d4f04a58a02dcc0202a11b30071dcf8b8b9e2a9abed4",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/100.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/100.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 10520,
+      "sha256": "08e377f7610c84a058d72407bfe871c958b65d7894bc0d7dd93ea79fb7811591",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/104.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/104.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 10862,
+      "sha256": "eaf6f5c00adaf8550151bca8119e262b88159ee62174e6c25ed7bd0a0ef361f4",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/108.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/108.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 10968,
+      "sha256": "710b64781c6215d19791354086ea299d05de40c32a80bfa4ec77fd1f5276f81c",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/112.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/112.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 10968,
+      "sha256": "710b64781c6215d19791354086ea299d05de40c32a80bfa4ec77fd1f5276f81c",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/116.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/116.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 10968,
+      "sha256": "710b64781c6215d19791354086ea299d05de40c32a80bfa4ec77fd1f5276f81c",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/awakening/scrub/119.webp": {
+      "url": "/assets/noir/sequences/awakening/scrub/119.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 10968,
+      "sha256": "710b64781c6215d19791354086ea299d05de40c32a80bfa4ec77fd1f5276f81c",
+      "width": 704,
+      "height": 396,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "sequences/final-statement/key-000-entry.webp": {
+      "url": "/assets/noir/sequences/final-statement/key-000-entry.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 37436,
+      "sha256": "8b1651737c762743a3049efc7d6f4bcbd8f7b2a1fedf7573baba1bf210cb0836",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/closing.png + tools/render_motion.py"
+    },
+    "sequences/final-statement/key-047-signature.webp": {
+      "url": "/assets/noir/sequences/final-statement/key-047-signature.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 36106,
+      "sha256": "ef8521a355fcce6b5139281d7c705e88d46c2690ab784764e266a8e0820bb271",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/closing.png + tools/render_motion.py"
+    },
+    "sequences/final-statement/key-095-outro.webp": {
+      "url": "/assets/noir/sequences/final-statement/key-095-outro.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 25368,
+      "sha256": "096a6269d5f246dd32bb37967169ca2cb8abfd3f305eb1028d17759c6baee6cf",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/closing.png + tools/render_motion.py"
+    },
+    "sequences/night-circuit/key-000-entry.webp": {
+      "url": "/assets/noir/sequences/night-circuit/key-000-entry.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 52508,
+      "sha256": "bcc94376a4d555c803b51641d3efa23e82d83139c18fe59f148fdfa7e2b9d1cb",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/performance.png + tools/render_motion.py"
+    },
+    "sequences/night-circuit/key-032-apex.webp": {
+      "url": "/assets/noir/sequences/night-circuit/key-032-apex.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 50094,
+      "sha256": "3176a4f935cfb22a8b8128537da14dc93c55abfece7b36988924305d983a74c2",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/performance.png + tools/render_motion.py"
+    },
+    "sequences/night-circuit/key-063-tracking.webp": {
+      "url": "/assets/noir/sequences/night-circuit/key-063-tracking.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 47780,
+      "sha256": "a837d0ad7fa87c5d70c027222896c0c11f60de0b7e93656da6ca292b56f8593a",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/performance.png + tools/render_motion.py"
+    },
+    "sequences/night-circuit/key-095-exit.webp": {
+      "url": "/assets/noir/sequences/night-circuit/key-095-exit.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 48422,
+      "sha256": "39f6cf934db1bf1085cbb2e47a6567a37d8a4aa8964d19a6df043f94a34fb83d",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/performance.png + tools/render_motion.py"
+    },
+    "textures/brushed-titanium.webp": {
+      "url": "/assets/noir/textures/brushed-titanium.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 32066,
+      "sha256": "857d4c063a1ef6e5d155770aa12e34001c2a8ab14eb8c048d029494ff7e37a02",
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "materials/brushed-titanium.png"
+    },
+    "textures/carbon-twill.webp": {
+      "url": "/assets/noir/textures/carbon-twill.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 8124,
+      "sha256": "675080342bc20f5609ffe22da20f4593727d4d5d831b58c480eea93ad831802a",
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "materials/carbon-twill.png"
+    },
+    "textures/obsidian-paint.webp": {
+      "url": "/assets/noir/textures/obsidian-paint.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 41956,
+      "sha256": "f1f3810b7b17593b7a03ac730116b122c5c2ee45fc8a4d4c3110879a4ed0711a",
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "materials/obsidian-paint.png"
+    },
+    "video/awakening-mobile.mp4": {
+      "url": "/assets/noir/video/awakening-mobile.mp4",
+      "status": "FINAL",
+      "mime": "video/mp4",
+      "bytes": 288849,
+      "sha256": "326186bbcd5a041cecf7f84ae917dfe71c7dfdcf3027b654f7c17f35733459a4",
+      "width": 720,
+      "height": 960,
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "fps": 24,
+      "frames": 120,
+      "durationSeconds": 5.0,
+      "audio": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "video/awakening.mp4": {
+      "url": "/assets/noir/video/awakening.mp4",
+      "status": "FINAL",
+      "mime": "video/mp4",
+      "bytes": 1123222,
+      "sha256": "a50f3bd9072e162f6c696b4b005c9eda7ab64f750b4c8e1adfbd648ab0353202",
+      "width": 1440,
+      "height": 810,
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "fps": 24,
+      "frames": 120,
+      "durationSeconds": 5.0,
+      "audio": false,
+      "productionSource": "sources/awakening.png + tools/render_motion.py"
+    },
+    "video/final-statement-mobile.mp4": {
+      "url": "/assets/noir/video/final-statement-mobile.mp4",
+      "status": "FINAL",
+      "mime": "video/mp4",
+      "bytes": 315702,
+      "sha256": "54d3bf1bf949bff2f227ce97874be4f0f38a6d0d46cb5a0a0c8041fe4339d2d5",
+      "width": 720,
+      "height": 960,
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "fps": 24,
+      "frames": 96,
+      "durationSeconds": 4.0,
+      "audio": false,
+      "productionSource": "sources/closing.png + tools/render_motion.py"
+    },
+    "video/final-statement-poster.webp": {
+      "url": "/assets/noir/video/final-statement-poster.webp",
+      "status": "FINAL",
+      "mime": "image/webp",
+      "bytes": 38180,
+      "sha256": "b59170caa4041dfbf6e2389256762c957dd92f65e15e9664aaba34134ed1840e",
+      "width": 1280,
+      "height": 720,
+      "mode": "RGB",
+      "alpha": false,
+      "productionSource": "sources/closing.png"
+    },
+    "video/final-statement.mp4": {
+      "url": "/assets/noir/video/final-statement.mp4",
+      "status": "FINAL",
+      "mime": "video/mp4",
+      "bytes": 1153776,
+      "sha256": "963846f21fc525dc05f0bca54ba92ea8b41d5dc68e238ef8b4cfa6185a404465",
+      "width": 1440,
+      "height": 810,
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "fps": 24,
+      "frames": 96,
+      "durationSeconds": 4.0,
+      "audio": false,
+      "productionSource": "sources/closing.png + tools/render_motion.py"
+    },
+    "video/night-circuit-mobile.mp4": {
+      "url": "/assets/noir/video/night-circuit-mobile.mp4",
+      "status": "FINAL",
+      "mime": "video/mp4",
+      "bytes": 363548,
+      "sha256": "f76163d0fcbf065dcaabd8c6911a819582da162dce96ad6362277dbe5ef6c42c",
+      "width": 720,
+      "height": 960,
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "fps": 24,
+      "frames": 96,
+      "durationSeconds": 4.0,
+      "audio": false,
+      "productionSource": "sources/performance.png + tools/render_motion.py"
+    },
+    "video/night-circuit.mp4": {
+      "url": "/assets/noir/video/night-circuit.mp4",
+      "status": "FINAL",
+      "mime": "video/mp4",
+      "bytes": 1170737,
+      "sha256": "b8f41b8fcb6dcbb4fe46a8b2fb072190796088263293ea08dc84f82dae8be9ca",
+      "width": 1440,
+      "height": 810,
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "fps": 24,
+      "frames": 96,
+      "durationSeconds": 4.0,
+      "audio": false,
+      "productionSource": "sources/performance.png + tools/render_motion.py"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" role="img" aria-labelledby="title desc">
+  <title id="title">NOIR NØ1 · Electric architecture</title>
+  <desc id="desc">Concept exploded view in three levels: body, battery and two drive units.</desc>
+  <defs>
+    <linearGradient id="body" x2="0" y2="1"><stop stop-color="#515d68"/><stop offset="1" stop-color="#171c22"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a7bacd" stroke-opacity=".14"/></pattern>
+  </defs>
+  <path fill="#101318" d="M0 0h1200v740H0Z"/>
+  <path fill="url(#grid)" d="M48 114h1104v555H48Z"/>
+  <g stroke="#465563" fill="none">
+    <path d="M48 114h1104M48 669h1104M307 326v67M876 326v67M307 475v61M876 475v61" stroke-dasharray="4 5"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#e9eef2" letter-spacing="2">
+    <text x="52" y="76" font-size="34">NØ1</text>
+    <text x="1147" y="72" text-anchor="end" font-size="15">ELECTRIC ARCHITECTURE · CONCEPT STUDY</text>
+    <text x="52" y="318" font-size="14">A · STRUCTURE</text>
+    <text x="52" y="425" font-size="14">B · BATTERY</text>
+    <text x="52" y="567" font-size="14">C · PROPULSION</text>
+    <text x="52" y="707" font-size="13" fill="#aab7c3">NOIR — BEYOND VELOCITY</text>
+    <text x="1148" y="707" text-anchor="end" font-size="13" fill="#aab7c3">NOT TO SCALE</text>
+  </g>
+  <g transform="translate(196 6)"><g stroke-linejoin="round">
+    <path d="M34 326L45 306 65 280Q96 246 131 228T208 211L252 209Q290 190 324 175Q381 147 447 150Q512 152 558 165L613 182Q673 178 715 188Q768 198 805 213L804 273Q800 303 784 319L773 326A65 65 0 0 0 711 213A67 67 0 0 0 656 327L266 336A64 64 0 1 0 147 337L37 338Z" fill="url(#body)" stroke="#bac3cd" stroke-width="1.8"/>
+    <path d="M260 211Q303 179 363 163Q427 139 493 159L555 172 577 188Q518 192 452 202Q343 207 260 211Z" fill="#151c23" stroke="#7c8996"/>
+    <path d="M271 326Q359 267 456 243Q543 221 630 212L639 221 574 283Q563 295 538 297Z" fill="#0b1015" stroke="#a3aeb9" stroke-width="1.2"/>
+    <path d="M38 330 132 326M266 331 648 330M559 173 510 190 479 202 454 234M138 228q52-23 115-19M696 198q60-3 104 17M273 317Q456 304 566 284" fill="none" stroke="#6b7582"/>
+    <path d="M72 292l11-9m-2 9 11-9m-2 9 11-9" fill="none" stroke="#e2eaf1" stroke-width="2"/>
+    <path d="M794 221l7 5m-9 0 7 5m-9 0 7 5" fill="none" stroke="#bd4858" stroke-width="1.7"/>
+    <g fill="#11151a" stroke="#b8c1cb" stroke-width="1.1">
+      <circle cx="206" cy="277" r="64"/><circle cx="206" cy="277" r="53"/>
+      <circle cx="206" cy="277" r="40" stroke-dasharray=".8 4.5" fill="none"/>
+      <g fill="#505a66"><path d="M203 269l-5-31 8-7 8 4-6 35Z" transform="rotate(0 206 277)"/><path d="M203 269l-5-31 8-7 8 4-6 35Z" transform="rotate(72 206 277)"/><path d="M203 269l-5-31 8-7 8 4-6 35Z" transform="rotate(144 206 277)"/><path d="M203 269l-5-31 8-7 8 4-6 35Z" transform="rotate(216 206 277)"/><path d="M203 269l-5-31 8-7 8 4-6 35Z" transform="rotate(288 206 277)"/></g><circle cx="206" cy="277" r="8"/>
+    </g>
+    <g fill="#11151a" stroke="#b8c1cb" stroke-width="1.1">
+      <circle cx="721" cy="277" r="64"/><circle cx="721" cy="277" r="53"/>
+      <circle cx="721" cy="277" r="40" stroke-dasharray=".8 4.5" fill="none"/>
+      <g fill="#505a66"><path d="M718 269l-5-31 8-7 8 4-6 35Z" transform="rotate(0 721 277)"/><path d="M718 269l-5-31 8-7 8 4-6 35Z" transform="rotate(72 721 277)"/><path d="M718 269l-5-31 8-7 8 4-6 35Z" transform="rotate(144 721 277)"/><path d="M718 269l-5-31 8-7 8 4-6 35Z" transform="rotate(216 721 277)"/><path d="M718 269l-5-31 8-7 8 4-6 35Z" transform="rotate(288 721 277)"/></g><circle cx="721" cy="277" r="8"/>
+    </g>
+  </g></g>
+  <g stroke="#b8c1cb" fill="#1f2933" stroke-width="1.6">
+    <rect x="313" y="368" width="568" height="88" rx="14"/>
+    <g stroke="#6a7b8a" fill="#35434f"><rect x="338" y="382" width="57" height="20" rx="3"/><rect x="403" y="382" width="57" height="20" rx="3"/><rect x="468" y="382" width="57" height="20" rx="3"/><rect x="533" y="382" width="57" height="20" rx="3"/><rect x="598" y="382" width="57" height="20" rx="3"/><rect x="663" y="382" width="57" height="20" rx="3"/><rect x="728" y="382" width="57" height="20" rx="3"/><rect x="793" y="382" width="57" height="20" rx="3"/><rect x="338" y="408" width="57" height="20" rx="3"/><rect x="403" y="408" width="57" height="20" rx="3"/><rect x="468" y="408" width="57" height="20" rx="3"/><rect x="533" y="408" width="57" height="20" rx="3"/><rect x="598" y="408" width="57" height="20" rx="3"/><rect x="663" y="408" width="57" height="20" rx="3"/><rect x="728" y="408" width="57" height="20" rx="3"/><rect x="793" y="408" width="57" height="20" rx="3"/><rect x="338" y="434" width="57" height="20" rx="3"/><rect x="403" y="434" width="57" height="20" rx="3"/><rect x="468" y="434" width="57" height="20" rx="3"/><rect x="533" y="434" width="57" height="20" rx="3"/><rect x="598" y="434" width="57" height="20" rx="3"/><rect x="663" y="434" width="57" height="20" rx="3"/><rect x="728" y="434" width="57" height="20" rx="3"/><rect x="793" y="434" width="57" height="20" rx="3"/></g>
+    <path d="M318 573h553v21H318Z" fill="#1b2530"/>
+    <rect x="273" y="546" width="129" height="72" rx="8"/>
+    <rect x="797" y="546" width="129" height="72" rx="8"/>
+    <circle cx="338" cy="582" r="22"/><circle cx="861" cy="582" r="22"/>
+  </g>
+  <path d="M338 551v10m0 42v10M861 551v10m0 42v10M370 582h427" stroke="#bd4858" stroke-width="1.8" fill="none"/>
+</svg>

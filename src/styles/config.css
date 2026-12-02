@@ -1,0 +1,61 @@
+/* ───────── 06 Make it yours ───────── */
+@property --glow { syntax: '<color>'; inherits: true; initial-value: rgb(134 28 45 / 0.16); }
+.config { --glow: rgb(134 28 45 / 0.16); transition: --glow 0.9s var(--ease-out); position: relative; padding: clamp(80px, 12vw, 160px) var(--pad) clamp(70px, 9vw, 130px); background: var(--graphite); overflow: clip; }
+.config-bg { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(1000px 560px at 25% 40%, var(--glow), transparent 70%), linear-gradient(115deg, var(--obsidian) 0 22%, transparent 22.2%), repeating-linear-gradient(115deg, rgb(255 255 255 / 0.018) 0 2px, transparent 2px 46px); }
+.config-head { position: relative; display: grid; gap: 18px; margin-bottom: clamp(28px, 4vw, 56px); }
+@media (min-width: 1000px) { .config-head { grid-template-columns: 1fr minmax(280px, 420px); align-items: end; } .config-head .eyebrow { grid-column: 1 / -1; } }
+.config-title { font-size: clamp(64px, 11vw, 176px); }
+.config-body { position: relative; display: grid; gap: clamp(24px, 3vw, 48px); align-items: start; }
+@media (min-width: 1000px) { .config-body { grid-template-columns: minmax(0, 1.9fr) minmax(340px, 1fr); } }
+
+.config-stage { position: relative; aspect-ratio: 836 / 470; overflow: hidden; background: #0a0b0e; touch-action: pan-y; cursor: grab;
+  clip-path: polygon(28px 0, 100% 0, 100% calc(100% - 28px), calc(100% - 28px) 100%, 0 100%, 0 28px); box-shadow: inset 0 0 0 1px var(--line); }
+.config-stage-wrap { filter: drop-shadow(0 40px 60px var(--glow)); }
+.config-stage:focus-visible { outline: 2px solid var(--silver); outline-offset: -6px; }
+.config-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; user-select: none; }
+.config-over { opacity: 0; clip-path: polygon(0% 0%, 0% 0%, -25% 100%, -25% 100%); will-change: clip-path, opacity, transform; }
+.config-edge { position: absolute; inset: 0; z-index: 0; opacity: 0; pointer-events: none; background: #fff; box-shadow: 0 0 40px rgb(255 255 255 / 0.5); clip-path: polygon(0% 0%, 0% 0%, -25% 100%, -25% 100%); }
+.config-over { z-index: 1; pointer-events: none; }
+.config-name, .config-arrows, .config-status { z-index: 3; }
+.config-shade { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(0deg, rgb(11 12 15 / 0.7), rgb(11 12 15 / 0) 32%); }
+.config-name { position: absolute; left: clamp(16px, 3%, 40px); bottom: clamp(12px, 3%, 34px); font-size: clamp(34px, 5.5vw, 84px); line-height: 0.9; animation: name-in 0.7s var(--ease-out) both; pointer-events: none; }
+@keyframes name-in { from { opacity: 0; transform: translateY(24px); clip-path: inset(0 0 100% 0); } to { opacity: 1; transform: none; clip-path: inset(0); } }
+.config-arrows { position: absolute; right: clamp(12px, 2.5%, 28px); bottom: clamp(12px, 3%, 28px); display: flex; gap: 8px; }
+.arrow { width: 48px; height: 48px; display: grid; place-items: center; cursor: pointer; background: rgb(11 12 15 / 0.7); border: 1px solid var(--line); backdrop-filter: blur(6px); transition: background 0.2s, border-color 0.2s; }
+.arrow:hover { background: var(--bone); color: var(--obsidian); }
+.config-status { position: absolute; left: 50%; top: 14px; transform: translateX(-50%); display: inline-flex; gap: 10px; align-items: center; padding: 8px 16px; background: rgb(11 12 15 / 0.85); border: 1px solid var(--line); font-size: 14px; letter-spacing: 0.08em; }
+.config-status i { width: 14px; height: 14px; border: 2px solid var(--titanium); border-top-color: var(--signal); border-radius: 50%; animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.config-panel { display: grid; gap: 26px; }
+.config-panel fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.config-panel legend { padding: 0; font-size: 14px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--silver); margin-bottom: 12px; }
+.opt-grid { display: grid; gap: 10px; }
+.opt-grid.paints { grid-template-columns: repeat(3, 1fr); }
+.opt-grid.wheels { grid-template-columns: repeat(2, 1fr); }
+.opt-grid.views { grid-template-columns: repeat(3, 1fr); }
+.opt { position: relative; display: grid; gap: 10px; justify-items: center; align-content: start; text-align: center; padding: 14px 8px 12px; min-height: 48px; cursor: pointer; background: rgb(255 255 255 / 0.03); box-shadow: inset 0 0 0 1px var(--line); transition: box-shadow 0.25s, background 0.25s; }
+.opt:hover { background: rgb(255 255 255 / 0.07); }
+.opt input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.opt:has(input:checked) { box-shadow: inset 0 0 0 2px var(--bone); background: rgb(255 255 255 / 0.08); }
+.opt:has(input:focus-visible) { outline: 2px solid var(--silver); outline-offset: 3px; }
+.opt-label { font-size: 14px; line-height: 1.25; color: var(--bone); }
+.swatch { width: 44px; height: 44px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.25), inset -8px -10px 18px rgb(0 0 0 / 0.45), inset 6px 8px 14px rgb(255 255 255 / 0.18); }
+.rim { width: 44px; height: 44px; border-radius: 50%; position: relative; background: #0d0e11; box-shadow: 0 0 0 3px #1a1c20, inset 0 0 0 1px rgb(255 255 255 / 0.2); }
+.rim::before { content: ""; position: absolute; inset: 5px; border-radius: 50%;
+  background: conic-gradient(from 18deg, var(--rim) 0 12%, transparent 12% 20%, var(--rim) 20% 32%, transparent 32% 40%, var(--rim) 40% 52%, transparent 52% 60%, var(--rim) 60% 72%, transparent 72% 80%, var(--rim) 80% 92%, transparent 92% 100%); mask: radial-gradient(circle, transparent 28%, #000 30%); -webkit-mask: radial-gradient(circle, transparent 28%, #000 30%); }
+.rim-forged { --rim: #4b4f57; }
+.rim-machined { --rim: #b9bec6; }
+.opt.view { min-height: 52px; align-content: center; }
+.config-sum { display: grid; gap: 8px; padding-top: 4px; border-top: 1px solid var(--line); }
+.sum-line { font-family: var(--font-display); font-size: clamp(22px, 2vw, 28px); text-transform: uppercase; letter-spacing: 0.04em; line-height: 1.1; padding-top: 16px; }
+.config-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.config-error { display: grid; gap: 10px; padding: 14px 16px; border-left: 3px solid var(--signal); background: rgb(240 69 93 / 0.08); }
+
+@media (max-width: 640px) {
+  .config-name { font-size: clamp(22px, 7.4vw, 40px); bottom: auto; top: 12px; }
+  .config-arrows { bottom: 12px; }
+}
+@media (max-width: 520px) {
+  .opt-grid.paints .opt-label { font-size: 13px; }
+}

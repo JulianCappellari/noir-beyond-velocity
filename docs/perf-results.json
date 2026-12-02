@@ -1,0 +1,53 @@
+{
+  "condition": "Chrome (headless, SwiftShader software WebGL), Windows 11, localhost static server, no network throttling, no GPU",
+  "bundle": {
+    "js_raw": 781424,
+    "js_gzip": 249336,
+    "css_raw": 50139,
+    "css_gzip": 11771
+  },
+  "runs": [
+    {
+      "viewport": "desktop 1440x900",
+      "initialLoad": {
+        "transferredKB": 1747,
+        "requests": 64,
+        "dcl": 22,
+        "load": 145
+      },
+      "lcp_ms": 488,
+      "cls_initial_load": 0,
+      "cls_added_during_full_scroll": 0.001,
+      "scrollFrames": {
+        "count": 787,
+        "p50_ms": 29.1,
+        "p95_ms": 166.7,
+        "p99_ms": 304.2,
+        "over50ms": 177
+      },
+      "jsHeapMB": 7,
+      "totalTransferredKB_afterFullScroll": 3260
+    },
+    {
+      "viewport": "mobile 390x844",
+      "initialLoad": {
+        "transferredKB": 1190,
+        "requests": 52,
+        "dcl": 38,
+        "load": 255
+      },
+      "lcp_ms": 4048,
+      "cls_initial_load": 0,
+      "cls_added_during_full_scroll": 0,
+      "scrollFrames": {
+        "count": 2578,
+        "p50_ms": 12.5,
+        "p95_ms": 33.4,
+        "p99_ms": 58.4,
+        "over50ms": 35
+      },
+      "jsHeapMB": 8,
+      "totalTransferredKB_afterFullScroll": 2528
+    }
+  ]
+}

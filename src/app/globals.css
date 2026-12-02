@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "../styles/base.css";
+@import "../styles/hero.css";
+@import "../styles/speed.css";
+@import "../styles/perf.css";
+@import "../styles/cockpit.css";
+@import "../styles/eng.css";
+@import "../styles/config.css";
+@import "../styles/final.css";

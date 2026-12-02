@@ -1,0 +1,47 @@
+/* ───────── 07 The Final Statement ───────── */
+.statement { background: #000; }
+.st-pin { min-height: 0; overflow: visible; }
+.st-media { position: relative; aspect-ratio: 16 / 9; }
+.st-scrim { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgb(0 0 0 / 0.78), rgb(0 0 0 / 0) 46%), linear-gradient(0deg, rgb(0 0 0 / 0.7), rgb(0 0 0 / 0) 36%); }
+.st-copy { padding: 40px var(--pad) 40px; display: grid; gap: 20px; justify-items: start; }
+.st-title { font-size: clamp(64px, 10.5vw, 190px); line-height: 0.82; font-weight: 600; }
+.st-line { display: block; }
+.st-rule { display: block; width: 160px; height: 3px; background: var(--signal); transform-origin: 0 50%; transform: skewX(-35deg); }
+.st-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+
+html.cinema .st-pin { height: 100svh; min-height: 560px; overflow: clip; }
+html.cinema .st-media { position: absolute; inset: 0; aspect-ratio: auto; }
+html.cinema .st-copy { position: absolute; z-index: 5; inset: clamp(86px, 12svh, 130px) var(--pad) clamp(30px, 6svh, 64px); padding: 0; align-content: space-between; justify-items: start; grid-template-rows: auto auto auto 1fr; }
+html.cinema .st-eyebrow, html.cinema .st-sub, html.cinema .st-cta { opacity: 0; }
+html.cinema .st-rule { transform: skewX(-35deg) scaleX(0); }
+html.cinema .st-copy { display: flex; flex-direction: column; gap: 16px; justify-content: flex-start; }
+html.cinema .st-sub { margin-top: auto; max-width: 44ch; }
+
+.st-foot { background: #000; border-top: 1px solid var(--line); padding: clamp(36px, 6vw, 80px) var(--pad); }
+.st-foot-inner { display: grid; gap: 16px; max-width: 820px; color: var(--silver); font-size: 16px; }
+.st-emblem { width: 56px; height: 56px; opacity: 0.9; }
+.st-foot strong { color: var(--bone); }
+
+/* reservation dialog */
+.reserve { border: 0; padding: 0; background: transparent; color: var(--bone); width: min(560px, calc(100vw - 24px)); max-height: calc(100svh - 24px); margin: auto; overflow: visible; }
+.reserve::backdrop { background: rgb(0 0 0 / 0.78); backdrop-filter: blur(6px); }
+.reserve[open] .reserve-card { animation: dlg 0.55s var(--ease-out) both; }
+@keyframes dlg { from { opacity: 0; transform: translateY(28px); clip-path: polygon(0 0, 0 0, 0 100%, 0 100%); } to { opacity: 1; transform: none; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); } }
+.reserve-card { position: relative; background: var(--graphite); padding: clamp(24px, 4vw, 40px); max-height: calc(100svh - 24px); overflow: auto; box-shadow: inset 0 0 0 1px var(--line), 0 40px 120px rgb(0 0 0 / 0.7); clip-path: polygon(24px 0, 100% 0, 100% calc(100% - 24px), calc(100% - 24px) 100%, 0 100%, 0 24px); }
+.reserve-x { position: absolute; right: 12px; top: 12px; width: 44px; height: 44px; display: grid; place-items: center; background: transparent; border: 0; cursor: pointer; color: var(--silver); }
+.reserve-x:hover { color: #fff; }
+.demo-banner { margin: 0 0 18px; padding: 10px 14px; background: rgb(240 69 93 / 0.12); border-left: 3px solid var(--signal); font-size: 15px; }
+.reserve h3 { font-size: clamp(34px, 5vw, 52px); line-height: 0.95; margin-bottom: 12px; }
+.reserve-config { color: var(--silver); margin-bottom: 18px; font-size: 16px; }
+.reserve form { display: grid; gap: 16px; }
+.field { display: grid; gap: 6px; }
+.field label { font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--silver); }
+.field input[type="text"], .field input[type="email"], .field select { min-height: 48px; padding: 0 14px; background: var(--obsidian); color: var(--bone); border: 1px solid var(--titanium); font: inherit; font-size: 17px; border-radius: 0; }
+.field input[aria-invalid="true"], .field select[aria-invalid="true"] { border-color: var(--signal); box-shadow: 0 0 0 1px var(--signal); }
+.field.check { grid-template-columns: 24px 1fr; align-items: start; column-gap: 12px; }
+.field.check input { width: 22px; height: 22px; margin-top: 2px; accent-color: var(--signal); }
+.field.check label { text-transform: none; letter-spacing: 0; font-size: 16px; color: var(--bone); }
+.field.check .err { grid-column: 1 / -1; }
+.err { color: #ff8da0; font-size: 15px; }
+.form-errors { color: #ff8da0; font-weight: 600; }
+.reserve-done { display: grid; gap: 14px; justify-items: start; }
